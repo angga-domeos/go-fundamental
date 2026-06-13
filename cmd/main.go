@@ -1,9 +1,10 @@
 package main
 
 import (
-	"fmt"
+	lopping "github.com/angga-domeos/go-fundamental/learning"
 )
 
 func main() {
-	fmt.Println("hello world")
+
+	lopping.LoopingGo()
 }
